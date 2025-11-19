@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/([a-zA-Z0-9_-]{1,10})",
+      "destination": "/api/redirect.js?shortCode=$1"
+    }
+  ]
+}
+
